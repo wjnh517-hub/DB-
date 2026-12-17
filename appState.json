@@ -1,1 +1,526 @@
-{"currentUser":null,"users":[{"id":"M001","phone":"1234","name":"관리자","password":"0000","role":"admin","status":"approved","joinDate":"2026-01-01","memo":"관리자 계정","photos":[],"preRegistered":false},{"id":"M002","phone":"2","name":"플린샬롯","password":"1111","role":"member","status":"approved","joinDate":"2026-02-01","memo":"열심히 참여 중이십니다.","photos":[],"preRegistered":false},{"id":"M003","phone":"4","name":"유정은","password":"1111","role":"member","status":"approved","joinDate":"2026-02-15","memo":"시간 변경 요청 원활","photos":[],"preRegistered":false},{"id":"M004","phone":"3","name":"김정인","password":"1111","role":"member","status":"approved","joinDate":"2026-03-01","memo":"성실한 수강생","photos":[],"preRegistered":false},{"id":"M005","phone":"5","name":"신현미","password":"1111","role":"member","status":"approved","joinDate":"2026-03-01","memo":"","photos":[],"preRegistered":false},{"id":"M006","phone":"6","name":"이은주","password":"1111","role":"member","status":"approved","joinDate":"2026-03-01","memo":"","photos":[],"preRegistered":false},{"id":"M007","phone":"7","name":"김건우","password":"1111","role":"member","status":"approved","joinDate":"2026-03-01","memo":"","photos":[],"preRegistered":false},{"id":"M008","phone":"8","name":"오희석","password":"1111","role":"member","status":"approved","joinDate":"2026-03-01","memo":"","photos":[],"preRegistered":false},{"id":"M009","phone":"9","name":"강효정","password":"1111","role":"member","status":"approved","joinDate":"2026-03-01","memo":"","photos":[],"preRegistered":false},{"id":"M010","phone":"1111","name":"박진하","password":"1111","role":"member","status":"approved","joinDate":"2026-03-01","memo":"","photos":[],"preRegistered":false},{"id":"M011","phone":"11","name":"김도연","password":"1111","role":"member","status":"approved","joinDate":"2026-03-01","memo":"","photos":[],"preRegistered":false},{"id":"M012","phone":"2222","name":"홍길동","password":"1111","role":"member","status":"approved","joinDate":"2026-03-05","memo":"미수강 신규 회원 예시","photos":[],"preRegistered":true},{"id":"M013","phone":"3333","name":"이용대","password":"1111","role":"member","status":"approved","joinDate":"2026-12-16","memo":"","photos":[],"preRegistered":false},{"id":"M014","phone":"14","name":"안세영","password":"1111","role":"member","status":"approved","joinDate":"2026-12-16","memo":"관리자 사전 등록 회원","photos":[],"preRegistered":false},{"id":null,"phone":"0000","name":"대기되나요","password":"1111","role":"member","status":"pending","joinDate":"2026-12-16","memo":"","photos":[],"preRegistered":false},{"id":null,"phone":"99","name":"ㅁㅈㅈ","password":"1111","role":"member","status":"pending","joinDate":"2026-12-16","memo":"","photos":[],"preRegistered":false},{"id":"M015","phone":"15","name":"조영미","password":"","role":"member","status":"approved","joinDate":"2026-12-17","memo":"관리자 사전 등록 회원","photos":[],"preRegistered":true}],"monthlyTimetables":{"2026-12":{"title":"토요일 주말레슨 인원배정","slots":[{"time":"1시","colorHeader":"bg-sky-50 text-sky-900 border-sky-200","rows":[{"range":"00-15","member":"플린샬롯"},{"range":"15-30","member":""},{"range":"30-45","member":""},{"range":"45-00","member":"유정은"}]},{"time":"2시","colorHeader":"bg-pink-50 text-pink-900 border-pink-200","rows":[{"range":"00-15","member":"이은주"},{"range":"15-30","member":"김건우"},{"range":"30-45","member":"오희석"},{"range":"45-00","member":"강효정"}]},{"time":"3시","colorHeader":"bg-indigo-50 text-indigo-900 border-indigo-200","rows":[{"range":"00-15","member":"박진하"},{"range":"15-30","member":"김도연"},{"range":"30-45","member":""},{"range":"45-00","member":"조영미"}]}]},"2027-01":{"title":"토요일 주말레슨 인원배정","slots":[{"time":"1시","colorHeader":"bg-sky-50 text-sky-900 border-sky-200","rows":[{"range":"00-15","member":""},{"range":"15-30","member":"유정은"},{"range":"30-45","member":"김정인"},{"range":"45-00","member":"신현미"}]},{"time":"2시","colorHeader":"bg-pink-50 text-pink-900 border-pink-200","rows":[{"range":"00-15","member":"이은주"},{"range":"15-30","member":"플린샬롯"},{"range":"30-45","member":"오희석"},{"range":"45-00","member":"강효정"}]},{"time":"3시","colorHeader":"bg-indigo-50 text-indigo-900 border-indigo-200","rows":[{"range":"00-15","member":""},{"range":"15-30","member":"김도연"},{"range":"30-45","member":"박진하"},{"range":"45-00","member":""}]}]}},"viewYear":2026,"viewMonth":12,"timetableYear":2026,"timetableMonth":12,"monthlySchedule":{"2026-12":{"isRegistered":true,"dates":{"2026-12-05":"class","2026-12-12":"class","2026-12-19":"class","2026-12-26":"class"},"feeNotice":"12월 레슨비(총 4회) : 100,000원\n※ 12월 31일 전까지 입금 부탁드립니다."},"2027-01":{"isRegistered":false,"dates":{},"feeNotice":""},"2026-11":{"isRegistered":true,"dates":{"2026-11-07":"class","2026-11-14":"off","2026-11-21":"class","2026-11-28":"class"},"feeNotice":"11월 레슨비(총 3회) : 75,000원\n※ 11월 30일 전까지 입금 부탁드립니다."},"2026-10":{"isRegistered":true,"dates":{"2026-10-10":"class","2026-10-17":"class","2026-10-24":"class","2026-10-31":"class"},"feeNotice":"10월 레슨비(총 4회) : 100,000원\n※ 10월 31일 전까지 입금 부탁드립니다."},"2026-09":{"isRegistered":true,"dates":{"2026-09-05":"class","2026-09-12":"class","2026-09-19":"class"},"feeNotice":"9월 레슨비(총 3회) : 75,000원\n※ 9월 30일 전까지 입금 부탁드립니다."},"2026-08":{"isRegistered":true,"dates":{"2026-08-01":"class","2026-08-08":"class","2026-08-22":"class","2026-08-29":"class"},"feeNotice":"8월 레슨비(총 4회) : 100,000원\n※ 8월 31일 전까지 입금 부탁드립니다."}},"isEditingDates":false,"tempDatesEdit":{"2026-08-01":"class","2026-08-08":"class","2026-08-22":"class","2026-08-29":"class"},"attendanceRecords":{"2026-12-19":{"M010":"attending","M003":"absent","M005":"attending","M006":"attending","M009":"attending","M011":"absent"}},"changeRequests":[{"id":"R5","userId":"M011","phone":"11","name":"김도연","requestDate":"2026-12-16 15:17","content":"희망시간 3:45-00 / 사유: 내맘이에요","status":"미응답","comment":"","isNewApplication":false,"logs":[{"date":"2026-12-16 15:17","status":"미응답","comment":"시간 변경 신청 접수"}]},{"id":"R4","userId":"M010","phone":"1111","name":"박진하","requestDate":"2026-12-16 10:12","content":"원하는 시간: 3시 30-45 / 사유: 없음","status":"처리완료","comment":"1월 시간표(3:30-45)로 변경 적용됨","isNewApplication":false,"logs":[{"date":"2026-12-16 10:12","status":"미응답","comment":"시간 변경 신청 접수"},{"date":"2026-12-16 15:18","status":"처리중","comment":"1월 시간표(3:30-45)로 변경 적용됨"},{"date":"2026-12-16 15:18","status":"처리완료","comment":"1월 시간표(3:30-45)로 변경 적용됨"}]},{"id":"R3","phone":"01044445555","name":"박진하","requestDate":"2026-12-16 03:56","content":"희망 시간: 3시 45-00 / 사유: 해줘요","status":"처리완료","comment":"[요청취소] 처리되었습니다.","isNewRegistration":false,"logs":[{"date":"2026-12-16 03:56","status":"미응답","comment":"시간 변경 요청"},{"date":"2026-12-16 03:58","status":"처리중","comment":""},{"date":"2026-12-16 03:58","status":"처리완료","comment":"[요청취소] 처리되었습니다."}]},{"id":"R1","phone":"01012345678","name":"플린샬롯","requestDate":"2026-12-01 14:30","content":"원하는 시간: 2시 15-30 / 사유: 개인일정","status":"처리완료","comment":"1월 시간표(2:15-30)로 변경 적용됨","isNewRegistration":false,"logs":[{"date":"2026-12-01 14:30","status":"미응답","comment":"신청 접수"},{"date":"2026-12-16 03:59","status":"처리중","comment":"다음달 반영예정"},{"date":"2026-12-16 03:59","status":"처리중","comment":"다음달 반영예정"},{"date":"2026-12-16 09:47","status":"처리중","comment":"1월 시간표(2시 15-30)로 변경 적용됨"},{"date":"2026-12-16 15:15","status":"처리중","comment":"1월 시간표(2시 15-30)로 변경예정"},{"date":"2026-12-16 15:18","status":"처리중","comment":"1월 시간표(2:15-30)로 변경 적용됨"},{"date":"2026-12-16 15:18","status":"처리완료","comment":"1월 시간표(2:15-30)로 변경 적용됨"}]},{"id":"R2","phone":"01087654321","name":"유정은","requestDate":"2026-11-20 11:10","content":"원하는 시간: 1시 15-30 / 사유: 직장이슈","status":"처리완료","comment":"12월 시간표에 반영 완료했습니다.","isNewRegistration":false,"logs":[{"date":"2026-11-20 11:10","status":"미응답","comment":"신청 접수"},{"date":"2026-11-21 09:00","status":"처리완료","comment":"12월 시간표에 반영 완료했습니다."}]}],"passwordResetRequests":{},"currentView":"login","adminTab":"members","selectedMemberDetailPhone":"11","selectedAttendanceMemberPhone":"2","attendanceViewDate":"2026-12-19","editingChangeRequestId":null,"adminMemberFilterTab":"assigned","nextMonthEnrollment":{"2027-01":{"M010":"paid","M011":"drop","M004":"enroll","M006":"paid"},"2026-12":{"M008":"paid","M002":"paid","M003":"paid","M004":"paid","M005":"paid","M006":"paid","M007":"paid","M009":"paid","M011":"paid","M010":"paid"}},"inquiries":[],"rejectedUsers":[{"name":"거부용","phone":"99","rejectedDate":"2026-12-16","reason":"ㅈㅅ"}],"dormantUsers":[],"devRequests":[{"date":"2026-12-17","text":"웬만하면 그냥 참고 사용하는 것을 추천합니다."}]}
+{
+  "currentUser": null,
+  "users": [
+    {
+      "id": "M000",
+      "phone": "1234",
+      "name": "관리자",
+      "password": "1234",
+      "role": "admin",
+      "status": "approved",
+      "joinDate": "2026-01-01",
+      "memo": "관리자 계정",
+      "photos": [],
+      "preRegistered": false
+    },
+    {
+      "id": "M001",
+      "phone": "1111",
+      "name": "강효정",
+      "password": "1111",
+      "role": "member",
+      "status": "approved",
+      "joinDate": "2026-02-01",
+      "memo": "열심히 참여 중이십니다.",
+      "photos": [],
+      "preRegistered": false
+    },
+    {
+      "id": "M002",
+      "phone": "2",
+      "name": "김도연",
+      "password": "1111",
+      "role": "member",
+      "status": "approved",
+      "joinDate": "2026-02-15",
+      "memo": "",
+      "photos": [],
+      "preRegistered": false
+    },
+    {
+      "id": "M004",
+      "phone": "4",
+      "name": "이은주",
+      "password": "1111",
+      "role": "member",
+      "status": "approved",
+      "joinDate": "2026-03-01",
+      "memo": "성실한 수강생",
+      "photos": [],
+      "preRegistered": false
+    },
+    {
+      "id": "M005",
+      "phone": "5",
+      "name": "김건우",
+      "password": "1111",
+      "role": "member",
+      "status": "approved",
+      "joinDate": "2026-03-01",
+      "memo": "",
+      "photos": [],
+      "preRegistered": false
+    },
+    {
+      "id": "M006",
+      "phone": "6",
+      "name": "플린샬롯",
+      "password": "1111",
+      "role": "member",
+      "status": "approved",
+      "joinDate": "2026-03-01",
+      "memo": "",
+      "photos": [],
+      "preRegistered": false
+    },
+    {
+      "id": "M007",
+      "phone": "7",
+      "name": "오희석",
+      "password": "1111",
+      "role": "member",
+      "status": "approved",
+      "joinDate": "2026-03-01",
+      "memo": "",
+      "photos": [],
+      "preRegistered": false
+    },
+    {
+      "id": "M008",
+      "phone": "8",
+      "name": "유정은",
+      "password": "1111",
+      "role": "member",
+      "status": "approved",
+      "joinDate": "2026-03-01",
+      "memo": "",
+      "photos": [],
+      "preRegistered": false
+    },
+    {
+      "id": "M009",
+      "phone": "9",
+      "name": "조영미",
+      "password": "1111",
+      "role": "member",
+      "status": "approved",
+      "joinDate": "2026-03-01",
+      "memo": "",
+      "photos": [],
+      "preRegistered": false
+    },
+    {
+      "id": "M010",
+      "phone": "1111",
+      "name": "박진하",
+      "password": "1111",
+      "role": "member",
+      "status": "approved",
+      "joinDate": "2026-03-01",
+      "memo": "",
+      "photos": [],
+      "preRegistered": false
+    },
+    {
+      "id": "M011",
+      "phone": "11",
+      "name": "김정인",
+      "password": "1111",
+      "role": "member",
+      "status": "approved",
+      "joinDate": "2026-03-01",
+      "memo": "",
+      "photos": [],
+      "preRegistered": false
+    },
+    {
+      "id": "M012",
+      "phone": "12",
+      "name": "신현미",
+      "password": "1111",
+      "role": "member",
+      "status": "approved",
+      "joinDate": "2026-03-05",
+      "memo": "",
+      "photos": [],
+      "preRegistered": false
+    },
+    {
+      "id": "M333",
+      "phone": "3333",
+      "name": "사전등록",
+      "password": "1111",
+      "role": "member",
+      "status": "approved",
+      "joinDate": "2026-12-16",
+      "memo": "관리자 사전 등록 회원",
+      "photos": [],
+      "preRegistered": true
+    },
+    {
+      "id": "M222",
+      "phone": "2222",
+      "name": "미수강",
+      "password": "1111",
+      "role": "member",
+      "status": "approved",
+      "joinDate": "2026-12-16",
+      "memo": "미수강 회원 예시용",
+      "photos": [],
+      "preRegistered": false
+    },
+    {
+      "id": null,
+      "phone": "4444",
+      "name": "대기중",
+      "password": "1111",
+      "role": "member",
+      "status": "pending",
+      "joinDate": "2026-12-16",
+      "memo": "",
+      "photos": [],
+      "preRegistered": false
+    },
+    {
+      "id": null,
+      "phone": "9999",
+      "name": "거부용",
+      "password": "1111",
+      "role": "member",
+      "status": "pending",
+      "joinDate": "2026-12-16",
+      "memo": "",
+      "photos": [],
+      "preRegistered": false
+    },
+    {
+      "id": "M015",
+      "phone": "15",
+      "name": "조영미",
+      "password": "",
+      "role": "member",
+      "status": "approved",
+      "joinDate": "2026-12-17",
+      "memo": "",
+      "photos": [],
+      "preRegistered": true
+    }
+  ],
+  "monthlyTimetables": {
+    "2026-12": {
+      "title": "토요일 주말레슨 인원배정",
+      "slots": [
+        {
+          "time": "1시",
+          "colorHeader": "bg-sky-50 text-sky-900 border-sky-200",
+          "rows": [
+            {
+              "range": "00-15",
+              "member": "플린샬롯"
+            },
+            {
+              "range": "15-30",
+              "member": ""
+            },
+            {
+              "range": "30-45",
+              "member": ""
+            },
+            {
+              "range": "45-00",
+              "member": "유정은"
+            }
+          ]
+        },
+        {
+          "time": "2시",
+          "colorHeader": "bg-pink-50 text-pink-900 border-pink-200",
+          "rows": [
+            {
+              "range": "00-15",
+              "member": "이은주"
+            },
+            {
+              "range": "15-30",
+              "member": "김건우"
+            },
+            {
+              "range": "30-45",
+              "member": "오희석"
+            },
+            {
+              "range": "45-00",
+              "member": "강효정"
+            }
+          ]
+        },
+        {
+          "time": "3시",
+          "colorHeader": "bg-indigo-50 text-indigo-900 border-indigo-200",
+          "rows": [
+            {
+              "range": "00-15",
+              "member": "박진하"
+            },
+            {
+              "range": "15-30",
+              "member": "김도연"
+            },
+            {
+              "range": "30-45",
+              "member": ""
+            },
+            {
+              "range": "45-00",
+              "member": "조영미"
+            }
+          ]
+        }
+      ]
+    },
+    "2027-01": {
+      "title": "토요일 주말레슨 인원배정",
+      "slots": [
+        {
+          "time": "1시",
+          "colorHeader": "bg-sky-50 text-sky-900 border-sky-200",
+          "rows": [
+            {
+              "range": "00-15",
+              "member": ""
+            },
+            {
+              "range": "15-30",
+              "member": "유정은"
+            },
+            {
+              "range": "30-45",
+              "member": "김정인"
+            },
+            {
+              "range": "45-00",
+              "member": "신현미"
+            }
+          ]
+        },
+        {
+          "time": "2시",
+          "colorHeader": "bg-pink-50 text-pink-900 border-pink-200",
+          "rows": [
+            {
+              "range": "00-15",
+              "member": "이은주"
+            },
+            {
+              "range": "15-30",
+              "member": "플린샬롯"
+            },
+            {
+              "range": "30-45",
+              "member": "오희석"
+            },
+            {
+              "range": "45-00",
+              "member": "강효정"
+            }
+          ]
+        },
+        {
+          "time": "3시",
+          "colorHeader": "bg-indigo-50 text-indigo-900 border-indigo-200",
+          "rows": [
+            {
+              "range": "00-15",
+              "member": ""
+            },
+            {
+              "range": "15-30",
+              "member": "김도연"
+            },
+            {
+              "range": "30-45",
+              "member": "박진하"
+            },
+            {
+              "range": "45-00",
+              "member": ""
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "viewYear": 2026,
+  "viewMonth": 12,
+  "timetableYear": 2026,
+  "timetableMonth": 12,
+  "monthlySchedule": {
+    "2026-12": {
+      "isRegistered": true,
+      "dates": {
+        "2026-12-05": "class",
+        "2026-12-12": "class",
+        "2026-12-19": "class",
+        "2026-12-26": "class"
+      },
+      "feeNotice": "12월 레슨비(총 4회) : 100,000원\n※ 12월 31일 전까지 입금 부탁드립니다."
+    },
+    "2027-01": {
+      "isRegistered": false,
+      "dates": {
+
+      },
+      "feeNotice": ""
+    },
+    "2026-11": {
+      "isRegistered": true,
+      "dates": {
+        "2026-11-07": "class",
+        "2026-11-14": "off",
+        "2026-11-21": "class",
+        "2026-11-28": "class"
+      },
+      "feeNotice": "11월 레슨비(총 3회) : 75,000원\n※ 11월 30일 전까지 입금 부탁드립니다."
+    },
+    "2026-10": {
+      "isRegistered": true,
+      "dates": {
+        "2026-10-10": "class",
+        "2026-10-17": "class",
+        "2026-10-24": "class",
+        "2026-10-31": "class"
+      },
+      "feeNotice": "10월 레슨비(총 4회) : 100,000원\n※ 10월 31일 전까지 입금 부탁드립니다."
+    },
+    "2026-09": {
+      "isRegistered": true,
+      "dates": {
+        "2026-09-05": "class",
+        "2026-09-12": "class",
+        "2026-09-19": "class"
+      },
+      "feeNotice": "9월 레슨비(총 3회) : 75,000원\n※ 9월 30일 전까지 입금 부탁드립니다."
+    },
+    "2026-08": {
+      "isRegistered": true,
+      "dates": {
+        "2026-08-01": "class",
+        "2026-08-08": "class",
+        "2026-08-22": "class",
+        "2026-08-29": "class"
+      },
+      "feeNotice": "8월 레슨비(총 4회) : 100,000원\n※ 8월 31일 전까지 입금 부탁드립니다."
+    }
+  },
+  "isEditingDates": false,
+  "tempDatesEdit": {
+    "2026-08-01": "class",
+    "2026-08-08": "class",
+    "2026-08-22": "class",
+    "2026-08-29": "class"
+  },
+  "attendanceRecords": {
+    "2026-12-19": {
+      "M010": "attending",
+      "M003": "absent",
+      "M005": "attending",
+      "M006": "attending",
+      "M009": "attending",
+      "M011": "absent"
+    }
+  },
+  "changeRequests": [
+    {
+      "id": "R5",
+      "userId": "M011",
+      "phone": "11",
+      "name": "김도연",
+      "requestDate": "2026-12-16 15:17",
+      "content": "희망시간 3:45-00 / 사유: 내맘이에요",
+      "status": "미응답",
+      "comment": "",
+      "isNewApplication": false,
+      "logs": [
+        {
+          "date": "2026-12-16 15:17",
+          "status": "미응답",
+          "comment": "시간 변경 신청 접수"
+        }
+      ]
+    },
+    {
+      "id": "R4",
+      "userId": "M010",
+      "phone": "1111",
+      "name": "박진하",
+      "requestDate": "2026-12-16 10:12",
+      "content": "희망시간 3:30-45 / 사유: 없음",
+      "status": "처리완료",
+      "comment": "1월 시간표(3:30-45)로 변경 적용됨",
+      "isNewApplication": false,
+      "logs": [
+        {
+          "date": "2026-12-16 10:12",
+          "status": "미응답",
+          "comment": "시간 변경 신청 접수"
+        },
+        {
+          "date": "2026-12-16 15:18",
+          "status": "처리중",
+          "comment": "1월 시간표(3:30-45)로 변경 적용됨"
+        },
+        {
+          "date": "2026-12-16 15:18",
+          "status": "처리완료",
+          "comment": "1월 시간표(3:30-45)로 변경 적용됨"
+        }
+      ]
+    },
+  ],
+  "passwordResetRequests": {
+
+  },
+  "currentView": "login",
+  "adminTab": "members",
+  "selectedMemberDetailPhone": "11",
+  "selectedAttendanceMemberPhone": "2",
+  "attendanceViewDate": "2026-12-19",
+  "editingChangeRequestId": null,
+  "adminMemberFilterTab": "assigned",
+  "nextMonthEnrollment": {
+    "2027-01": {
+      "M010": "paid",
+      "M011": "drop",
+      "M004": "enroll",
+      "M006": "paid"
+    },
+    "2026-12": {
+      "M008": "paid",
+      "M002": "paid",
+      "M003": "paid",
+      "M004": "paid",
+      "M005": "paid",
+      "M006": "paid",
+      "M007": "paid",
+      "M009": "paid",
+      "M011": "paid",
+      "M010": "paid"
+    }
+  },
+  "inquiries": [],
+  "rejectedUsers": [
+    {
+      "name": "거부용",
+      "phone": "9999",
+      "rejectedDate": "2026-12-16",
+      "reason": "ㅈㅅ"
+    }
+  ],
+  "dormantUsers": [],
+  "devRequests": [
+    {
+      "date": "2026-12-17",
+      "text": "웬만하면 그냥 참고 사용하는 것을 추천합니다."
+    }
+  ]
+}
